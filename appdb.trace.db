@@ -1,0 +1,18 @@
+2026-03-22 09:02:15.697359-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PERSON" already exists; SQL statement:
+Create TABLE Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) ) [42101-240]
+2026-03-22 09:02:42.653467-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PERSON" already exists; SQL statement:
+Create TABLE Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) ) [42101-240]
+2026-03-22 09:03:21.048252-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PERSON" already exists; SQL statement:
+Create TABLE Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) ) [42101-240]
+2026-03-22 09:04:32.467789-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Syntax error in SQL statement "create TABLE [*]if not exist Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) )"; expected "identifier"; SQL statement:
+create TABLE if not exist Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) ) [42001-240]
+2026-03-22 09:05:13.554353-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "PERSON" already exists; SQL statement:
+create TABLE Person ( id int primary key, first_Name varchar(50), last_Name varchar(50) ) [42101-240]
+2026-03-22 09:47:56.931281-04:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "EMPLOYEE" not found; SQL statement:
+select e1_0.id,e1_0.dept,e1_0.name,e1_0.salary from employee e1_0 where e1_0.id=? [42102-240]
